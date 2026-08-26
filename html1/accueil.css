@@ -1,0 +1,44 @@
+/** @format */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  padding: 50px;
+  display: grid;
+  grid-template-columns: 2fr 10fr;
+  justify-content: left;
+  align-items: center;
+  background: linear-gradient(
+    to left,
+    rgb(255, 125, 125),
+    rgb(180, 180, 180),
+    rgb(125, 255, 255)
+  );
+}
+
+h1 {
+  text-align: center;
+}
+
+img {
+  clip-path: circle(40%);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 20px;
+}
+
+article {
+  width: 70%;
+  text-align: justify;
+  background-color: rgba(180, 180, 180, 0.5);
+  padding: 100px;
+  margin: 5px;
+}
